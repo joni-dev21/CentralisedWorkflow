@@ -1,0 +1,7 @@
+HTTPS 
+-Uses username & password
+Requires login every time
+SSH
+-Uses SSH keys for authentication
+-more secure
+-No need to enter password every time after setup
